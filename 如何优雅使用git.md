@@ -1,10 +1,7 @@
-* git_wiki    
-
 ##  基本命令
 ###  利用 git 上传本地文件、文件夹到 GitHub
 
-- 1.输入自己的用户名和邮箱（为注册 GITHUB 账号时的用户名和邮箱）
-
+-  1.输入自己的用户名和邮箱（为注册 GITHUB 账号时的用户名和邮箱）
 
 ```
 $ git config --global user.name "luyajun01@gmail.com"
