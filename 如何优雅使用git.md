@@ -6,10 +6,10 @@
 
 - 1.输入自己的用户名和邮箱（为注册 GITHUB 账号时的用户名和邮箱）
 
-#+begin_src git
-$ git config --global user.name "luyajun01@gmail.com"
-$ git config --global user.email "luyajun01@gmail.com"
-#+end_src
+
+`$ git config --global user.name "luyajun01@gmail.com"`
+`$ git config --global user.email "luyajun01@gmail.com"`
+
 
 - 2.设置 SSH key
 #+begin_src git
